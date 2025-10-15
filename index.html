@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Night Survey</title>
+    <style>
+        .error-message {
+            color: red;
+            font-style: italic;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>Movie Night Survey</h1>
+    <form id="movieForm" action="https://httpbin.org/post" method="post">
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            
+            <label for="userName">Your Name:</label>
+            <input type="text" id="userName" name="userName">
+            <span id="userNameError" class="error-message" aria-live="polite"></span>
+
+
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <span id="emailError" class="error-message" aria-live="polite"></span>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Movie Preferences</legend>
+            <p>Pick your favourite Movie genre:</p>
+
+            <label><input type="radio" name="genre" value="Action">Action</label><br>
+            <label><input type="radio" name="genre" value="Comedy"> Comedy</label><br>
+            <label><input type="radio" name="genre" value="Horror"> Horror</label><br>
+            <label><input type="radio" name="genre" value="Romance"> Romance</label>
+            <span id="genreError" class="error-message" aria-live="polite"></span>
+            
+            <fieldset>
+                <legend>Snacks You Enjoy</legend>
+                
+                <label><input type="checkbox" name="snack" value="Popcorn"> Popcorn</label><br>
+                <label><input type="checkbox" name="snack" value="Chips"> Chips</label><br>
+                <label><input type="checkbox" name="snack" value="Chocolate"> Chocolate</label><br>
+                <label><input type="checkbox" name="snack" value="Soda"> Soda</label>
+            </fieldset>
+
+            <label for="platform">Preferred Platform:</label>
+            <select id="platform" name="platform">
+                <option value="">Choose Platform</option>
+                <option value="Netflix">Netflix</option>
+                <option value="Disney+">Disney+</option>
+                <option value="Prime Video">Prime Video</option>
+                <option value="Theater">Theater</option>
+            </select>
+            <span id="platformError" class="error-message" aria-live="polite"></span>
+
+            <label for="movieCode">MoviePass Code ( MOV-2025):</label>
+            <input type="text" id="movieCode" name="movieCode" placeholder="MOV-2005">
+            <span id="movieCodeError" class="error-message" aria-live="polite"></span>
+            
+
+            <label for="movieDate">Next Movie Night:</label>
+            <input type="date" id="movieDate" name="movieDate">
+            <span id="movieDateError" class="error-message" aria-live="polite"></span>
+
+            <label for="comments">Any Comments:</label>
+            <textarea id="comments" name="comments" rows="4" cols="40" placeholder="Share your movie thoughts"></textarea>
+            <span id="commentsError" class="error-message" aria-live="polite"></span>
+
+        </fieldset>
+
+        <input type="submit" value="Submit">
+
+        </form>
+        <footer></footer>
+</body>
+</html>
+

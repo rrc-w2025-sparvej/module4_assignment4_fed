@@ -83,6 +83,5 @@ input[type="submit"]:hover {
 @media (max-width: 600px) {
     form {
         width: 95%;
-        padding: 15px;
     }
 }

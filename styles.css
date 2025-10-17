@@ -57,7 +57,14 @@ textarea:focus {
     outline: none;
     background-color: #eef6ff;
 }
-
+/* Accessibilty feature */
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+  outline: 3px solid #4CAF50;
+  outline-offset: 2px;
+}
 
 input[type="submit"] {
     background-color: #007bff;
